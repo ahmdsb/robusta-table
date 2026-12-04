@@ -48,7 +48,7 @@
                 })"
                 :class="['fi-ta-col-manager-ctn', isLoading ? 'opacity-50' : '']"
             >
-                <div class="fi-ta-col-manager-header">
+                <div class="fi-ta-col-manager-header mb-4">
                     <{{ $secondLevelHeadingTag }} class="fi-ta-col-manager-heading">
                         {{ __('filament-tables::table.column_manager.heading') }}
                     </{{ $secondLevelHeadingTag }}>

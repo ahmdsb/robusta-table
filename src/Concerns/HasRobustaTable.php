@@ -4,8 +4,10 @@ namespace Evitenic\RobustaTable\Concerns;
 
 use Evitenic\RobustaTable\Tables\Components\EmbeddedTable;
 use Evitenic\RobustaTable\Tables\RobustaTable;
+use Filament\Schemas\Components\Component;
 use Filament\Schemas\Components\RenderHook;
 use Filament\Schemas\Schema;
+use Filament\Support\Components\Attributes\Unexposed;
 use Filament\Tables\Table;
 use Filament\View\PanelsRenderHook;
 
@@ -20,6 +22,7 @@ trait HasRobustaTable
         return RobustaTable::make($this);
     }
 
+    #[Unexposed]
     public function content(Schema $schema): Schema
     {
         return $schema
